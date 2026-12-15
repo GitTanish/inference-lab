@@ -1,0 +1,22 @@
+# Local artifacts
+vendor/
+models/
+data/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated benchmark output
+benchmarks/*.json
+
+# Research notes (paused, not committed)
+docs/10-*.md
